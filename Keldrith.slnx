@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Keldrith.Auth.Api/Keldrith.Auth.Api.csproj" />
+  <Project Path="Keldrith.Game.Tests/Keldrith.Game.Tests.csproj" />
+  <Project Path="Keldrith.Game/Keldrith.Game.csproj" />
+</Solution>
